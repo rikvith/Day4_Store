@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5fa;color:#152e4a;font:17px/1.4 system-ui,sans-serif}
+main{max-width:1080px;background:white;margin:24px auto;padding:24px 32px;border:1px solid #c0cfdb;border-radius:12px;overflow:auto}
+h1{font: bold 33px Georgia,serif;margin:10px 0 18px}h2{font-size:21px;margin-top:28px}
+header,nav,form,.filters,.row,.pages,.stats{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+header{margin-bottom:20px}header strong{font:bold 24px Georgia,serif;margin-right:auto}
+nav{border-bottom:2px solid #e3e9ef;padding-bottom:14px;gap:8px}
+button,input,select{font:inherit;padding:8px 12px;border-radius:5px}
+input,select{display:block;margin-top:4px;border:1px solid #94a7b6;color:#142944;background:white;max-width:100%;width:198px}
+label{font-weight:600;font-size:16px}
+button{background:#00645f;color:#fff;border:0;cursor:pointer}
+button:hover{filter:brightness(.91)}button:disabled{opacity:.45;cursor:default}
+button.light{background:#e8f0f7;color:#163756}
+button.remove{background:#fff2ed;color:#982e17}
+td button{margin:0 5px 0 0;padding:6px 10px}
+.stats{gap:0;background:#e8f4f2;padding:14px 0}
+.stats div{flex:auto;padding:0 20px}.stats b{display:block;font-size:30px;color:#00645f}
+form,.filters{align-items:flex-end;margin-bottom:20px}
+form{padding:15px;background:#f0f5f9}
+.row{justify-content:space-between;margin-bottom:10px}
+table{width:100%;text-align:left;border-collapse:collapse}
+th,td{padding:12px 10px;border-bottom:1px solid #ced9e4;overflow-wrap:anywhere}
+th{background:#1c395b;color:white;font-weight:500}
+.pages{margin-top:20px;justify-content:center}
+[role=status]{font-weight:600;color:#79421d}
+.login{max-width:410px;margin-top:60px}.login form{display:grid;gap:18px}.login input{width:100%}
+@media(max-width:700px){main{margin:0;padding:14px}button,body{font-size:15px}td,th{padding:8px}}
+.low{font-weight:700;color:#9b3819}label{color:#203955}h2{margin:17px 0 8px}p{margin:10px 0} header strong{color:#123e51}.stats b{font-size:27px}td{padding:9px 10px}body{background:#edf2f5}nav button{font-weight:600}button{background:#086558}

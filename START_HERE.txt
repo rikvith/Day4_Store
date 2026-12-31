@@ -1,0 +1,49 @@
+DAY 4: PRODUCT MANAGEMENT SYSTEM
+Campus Store, a separate MERN project for a Windows PC. No earlier days required.
+
+Prepare: Install Node.js 24.x with npm, VS Code and MongoDB Community Server
+as a local Windows service. The first npm ci in each folder needs internet.
+Use one fresh local database per pair. Extract the whole ZIP first.
+File > Open Folder in VS Code: open Day4_Store (the folder with backend and frontend).
+Terminal > New Terminal. Select Command Prompt from the arrow next to +.
+Use one line at a time. Wait for each command to finish.
+
+TERMINAL 1: Start at Day4_Store>
+node -v
+npm -v
+sc query MongoDB
+
+If the service says RUNNING, continue.
+If STOPPED, ask the instructor to use an administrator Command Prompt to run:
+net start MongoDB
+sc query MongoDB
+Error 1060? Ask the lab instructor about the service name or installation.
+
+TERMINAL 1: Return to Day4_Store> in VS Code
+cd backend
+npm ci
+npm run setup
+npm start
+
+Wait for MongoDB connected. Check http://127.0.0.1:5080/api/health
+in the browser. Expected: {"database":"connected"}.
+Keep Terminal 1 open.
+
+TERMINAL 2: Click +, choose Command Prompt. Begin at Day4_Store>
+cd frontend
+npm ci
+npm run dev
+
+Open http://localhost:5173/ in a browser. Leave both terminals running.
+See backend/logins.txt privately. Start with admin. Passwords are local
+practice passwords. Each line shows username, spaces, then password.
+Copy just the password after the spaces. Do not share or project this file.
+Do not create .env, logins.txt, node_modules or any database records by hand.
+
+Next time, start MongoDB and reopen the same folder. In separate terminals:
+1. cd backend          then npm start
+2. cd frontend         then npm run dev
+No setup or npm ci is needed if packages and settings are still intact.
+To stop, sign out, press Ctrl+C in each server terminal, then close the tabs.
+
+See README.md for the complete exercise, expected totals and troubleshooting.
